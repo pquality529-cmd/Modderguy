@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CricxCrate | Player</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* Basic Reset & Dark Theme */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #0A0F14; /* Matches the deep dark background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* The Player Container */
+.player-wrapper {
+  width: 95%;
+  max-width: 800px; /* Adjust this for desktop size preference */
+  position: relative;
+}
+
+/* 16:9 Aspect Ratio Box */
+.video-frame {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%; /* Perfect 16:9 ratio */
+  height: 0;
+  background: #000;
+  border-radius: 26px; /* Smooth rounded corners from your image */
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+#stream-player { 
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%; 
+  height: 100%; 
+  border: none; 
+}
+</style>
+</head>
+<body>
+
+    <div class="player-wrapper">
+        <div class="video-frame">
+            <iframe 
+                id="stream-player"
+                src="https://superkingsarmy-jiotvplayer.vercel.app/?id=1108" 
+                allow="autoplay; encrypted-media; fullscreen" 
+                allowfullscreen="true">
+            </iframe>
+        </div>
+    </div>
+
+</body>
+</html>
